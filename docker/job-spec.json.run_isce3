@@ -2,7 +2,7 @@
   "command": "notebook-pge-wrapper execute /home/jovyan/nisar-isce3-pge/notebook_pges/run_isce3.ipynb",
   "time_limit": 172800,
   "soft_time_limit": 172800,
-  "disk_usage": "200GB",
+  "disk_usage": "500GB",
   "runtime_options": {
     "gpus": "all"
   },
